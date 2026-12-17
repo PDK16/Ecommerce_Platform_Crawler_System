@@ -1,0 +1,14 @@
+# 《数据采集》课程设计 · 课题三（改造为苏宁易购）依赖清单
+# 安装命令：python -m pip install -r requirements.txt
+# 建议用国内镜像加速：python -m pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
+
+playwright>=1.66.0
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+
+# 说明：可视化不再依赖 pyecharts。
+# 看板用的是 ECharts 本体（assets/echarts.min.js），生成时会直接内联进 HTML，
+# 所以最终产物是"单文件、无外部依赖"的页面，双击即可打开。
+# 首次使用若 assets/ 里没有 echarts.min.js，执行一次：
+#   python -c "import report; report.download_echarts()"
